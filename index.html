@@ -27,6 +27,12 @@ img{max-width:100%;display:block}
 .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','29585223611089384');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=29585223611089384&ev=PageView&noscript=1"/></noscript>
 </head>
 <body>
 
@@ -356,6 +362,7 @@ footer{text-align:center;padding:28px 18px 40px;font-size:14px;color:var(--soft)
     const fk = document.getElementById('faq-kit');
     if (fk) fk.textContent = 'As 3 idades (3 a 5, 6 a 8 e 9 a 12 anos), com 120 atividades. Separado, sairia R$59,70.';
   }
+  document.querySelectorAll('[data-link]').forEach(a => a.addEventListener('click', () => { try { fbq('track', 'InitiateCheckout'); } catch (e) {} }));
   // Links dos checkouts na Kiwify.
   const LINKS = { i35: "https://pay.kiwify.com.br/5mmY6lD", i68: "https://pay.kiwify.com.br/o2nYbVD", i912: "https://pay.kiwify.com.br/rfivVil", kit: "https://pay.kiwify.com.br/kxAIQ9B" };
   for (const a of document.querySelectorAll('[data-link]')) {
