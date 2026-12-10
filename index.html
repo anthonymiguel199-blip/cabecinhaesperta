@@ -32,6 +32,8 @@ img{max-width:100%;display:block}
 
 <style>
 .hero{padding-top:28px;text-align:center}
+.plano{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:8px 16px;font-weight:800;font-size:15px;margin:0 0 14px}
+.alvo{outline:4px solid var(--sol);outline-offset:3px}
 .marca{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:900;font-size:20px}
 .marca img{width:46px}
 .marca b{color:var(--coral)}
@@ -50,8 +52,9 @@ img{max-width:100%;display:block}
 </style>
 <header class="band hero">
   <div class="wrap">
+    <p class="plano" id="plano" hidden></p>
     <div class="marca"><img src="img/mascote.png" alt=""> Cabecinha <b>Esperta</b></div>
-    <h1>Férias planejadas: 1 atividade por dia até a volta às aulas</h1>
+    <h1>Férias planejadas: 40 dias de atividades, 1 por dia</h1>
     <p class="apoio">Para crianças de 3 a 12 anos. Sem tela: só papel e lápis.</p>
     <div class="leque" aria-hidden="true">
       <img class="c1" src="img/capa-3a5.jpg" alt="">
@@ -60,7 +63,7 @@ img{max-width:100%;display:block}
       <img class="masc" src="img/mascote.png" alt="">
     </div>
     <div class="selos"><span>40 atividades</span><span>Calendário de 40 dias</span><span>Colorida + P&amp;B</span><span>Recebe na hora</span></div>
-    <a class="btn" href="#planos">Quero as férias planejadas</a>
+    <a class="btn" id="cta" href="#planos">Quero as férias planejadas</a>
     <p class="seguro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h1Zm2 0h6V7a3 3 0 0 0-6 0v3Z"/></svg>Compra segura · Acesso imediato por e-mail · Garantia de 7 dias</p>
   </div>
 </header>
@@ -79,7 +82,9 @@ img{max-width:100%;display:block}
   <div class="wrap">
     <p>As férias estão chegando. E com elas, a mesma pergunta todo dia:</p>
     <p class="pergunta">"O que eu faço com meu filho hoje sem deixar ele o dia inteiro no celular?"</p>
-    <p>A Cabecinha Esperta resolve isso antes das férias começarem. Você escolhe a idade do seu filho, imprime o calendário, e cada dia já tem uma atividade pronta. Uma por dia, até a volta às aulas. Sem você ter que inventar nada, sem tela, sem bagunça pra organizar.</p>
+    <p>Você sabe como é. Às 10 da manhã já vem o "mãe, não tem nada pra fazer". Você ainda tem que trabalhar, cozinhar, dar conta da casa, e o celular acaba virando a babá. Aí vem a culpa. E quando chega a hora de tirar o celular, vem a birra.</p>
+    <p>Agora imagine outra cena: seu filho sentado à mesa, concentrado na atividade do dia, pintando a estrelinha do calendário e pedindo "posso fazer mais uma?". E você tomando um café em paz.</p>
+    <p>A Cabecinha Esperta resolve isso antes das férias começarem. Você escolhe a idade do seu filho, imprime o calendário, e cada dia já tem uma atividade pronta. São 40 dias, uma por dia. Sem você ter que inventar nada, sem tela, sem bagunça pra organizar.</p>
   </div>
 </section>
 
@@ -143,7 +148,28 @@ img{max-width:100%;display:block}
       <li>Gabarito no final para conferir junto</li>
       <li>Certificado Missão Cumprida para o final das férias</li>
     </ul>
-    <p class="aviso">Não é tratamento, não é aula, não é promessa de nada. É diversão e rotina nas férias, com menos tela e mais tempo de qualidade.</p>
+    <p class="aviso">Não é aula nem tratamento. É diversão com rotina: menos tela e mais tempo junto.</p>
+  </div>
+</section>
+
+<style>
+.casa{background:#fff}
+.casa h2{text-align:center}
+.casa .sub{text-align:center;color:var(--soft);margin:8px auto 24px;max-width:560px}
+.fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:900px;margin:0 auto}
+.fotos figure{margin:0}
+.fotos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;box-shadow:0 10px 24px rgba(30,48,80,.14)}
+.fotos figcaption{font-weight:800;font-size:15px;margin-top:8px;text-align:center}
+@media(max-width:600px){.fotos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band casa">
+  <div class="wrap">
+    <h2>Assim fica em casa</h2>
+    <p class="sub">Fotos reais das folhas impressas sendo usadas na mesa da cozinha. Cada criança no seu nível, ao mesmo tempo.</p>
+    <div class="fotos">
+      <figure><img src="img/casa-1.jpg" alt="Duas crianças fazendo atividades impressas na mesa" loading="lazy"><figcaption>Uma de 6 e uma de 12 anos, cada uma na sua folha</figcaption></figure>
+      <figure><img src="img/casa-3.jpg" alt="Criança fazendo a atividade Qual é a sombra" loading="lazy"><figcaption>"Qual é a sombra?", do livro de 6 a 8 anos</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -242,6 +268,8 @@ img{max-width:100%;display:block}
 .b68{background:var(--teal);box-shadow:0 5px 0 #1f9a8f}
 .b912{background:var(--roxo);box-shadow:0 5px 0 #5a43d6}
 .top{border:4px solid var(--sol);position:relative}
+.de{font-size:15px;color:var(--soft);font-weight:700}.de s{color:var(--coral)}
+.prazo{margin:0;background:#fff4d6;border-radius:12px;padding:10px 12px;font-size:15px;font-weight:800}
 .fita{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--sol);color:var(--ink);font-weight:900;font-size:14px;padding:5px 14px;border-radius:999px;white-space:nowrap}
 .bkit{background:#1e3050;box-shadow:0 5px 0 #0c1a30;margin-top:auto}
 @media(max-width:720px){.cards{grid-template-columns:minmax(0,1fr)}}
@@ -263,8 +291,10 @@ img{max-width:100%;display:block}
       <div class="card top">
         <span class="fita">Para quem tem mais de um filho</span>
         <h3>Kit Completo</h3>
+        <div class="de" id="ancora">Separado: 3 idades (R$59,70) + Pack Natal (R$9,90) = <s>R$69,60</s></div>
         <div class="preco">R$37 <small>pagamento único</small></div>
-        <ul><li>As 3 idades: 120 atividades</li><li>Bônus: Pack Natal e Ano Novo, com 18 atividades</li><li>Colorida + P&amp;B, gabarito e certificado</li></ul>
+        <p class="prazo">Bônus Pack Natal e Ano Novo (R$9,90) grátis nas compras até 24/12.</p>
+        <ul><li>As 3 idades: 120 atividades</li><li class="bonus">Bônus: Pack Natal e Ano Novo, com 18 atividades</li><li>Colorida + P&amp;B, gabarito e certificado</li></ul>
         <a class="btn bkit" data-link="kit" href="https://pay.kiwify.com.br/kxAIQ9B">Quero o Kit Completo</a>
       </div>
     </div>
@@ -283,7 +313,7 @@ img{max-width:100%;display:block}
 <section class="band garantia">
   <div class="wrap">
     <div class="selo">7<small>dias</small></div>
-    <div><h2>Garantia de 7 dias</h2><p>Garantia incondicional de 7 dias: se não for o que você esperava, você pode pedir o reembolso em até 7 dias.</p></div>
+    <div><h2>Garantia de 7 dias</h2><p>O risco é todo nosso. Imprima e teste com seu filho por 7 dias. Se ele não curtir, devolvemos cada centavo, sem perguntas.</p></div>
   </div>
 </section>
 
@@ -306,7 +336,7 @@ img{max-width:100%;display:block}
     <details><summary>Tem gabarito?</summary><p>Sim. No final de cada livro tem o gabarito das atividades que têm resposta, pra conferir junto com seu filho. As de traçar e pintar não precisam: vale o capricho!</p></details>
     <details><summary>E se eu comprar depois que as férias começarem?</summary><p>Sem problema. O calendário é numerado: comece pela atividade 1 no dia em que receber e siga a ordem, uma por dia.</p></details>
     <details><summary>Quais são as formas de pagamento?</summary><p>Pix, cartão de crédito ou boleto. No Pix e no cartão o pagamento é confirmado na hora e o acesso chega no seu e-mail logo em seguida. No boleto, o acesso é liberado quando o banco confirma o pagamento.</p></details>
-    <details><summary>O que vem no Kit Completo?</summary><p>As 3 idades (120 atividades) + o Pack Natal e Ano Novo, com 18 atividades, de bônus.</p></details>
+    <details><summary>O que vem no Kit Completo?</summary><p id="faq-kit">As 3 idades (120 atividades) + o Pack Natal e Ano Novo, com 18 atividades, de bônus nas compras até 24/12. Separado, tudo isso sairia R$69,60.</p></details>
     <a class="btn" href="#planos" style="max-width:420px;margin:30px auto 0">Escolher meu plano</a>
   </div>
 </section>
@@ -318,12 +348,40 @@ footer{text-align:center;padding:28px 18px 40px;font-size:14px;color:var(--soft)
 
 <script>
 {
-  // Cole aqui os links dos checkouts Wiven. Enquanto estiver vazio, o botão só rola até os planos.
+  // Bônus de Natal só até 24/12/2026 (horário de Brasília). Depois disso, some da página.
+  if (Date.now() >= Date.parse('2026-12-25T00:00:00-03:00')) {
+    document.querySelectorAll('.prazo, .bonus').forEach(el => el.remove());
+    const a = document.getElementById('ancora');
+    if (a) a.innerHTML = 'Separado: 3 idades = <s>R$59,70</s>';
+    const fk = document.getElementById('faq-kit');
+    if (fk) fk.textContent = 'As 3 idades (3 a 5, 6 a 8 e 9 a 12 anos), com 120 atividades. Separado, sairia R$59,70.';
+  }
+  // Links dos checkouts na Kiwify.
   const LINKS = { i35: "https://pay.kiwify.com.br/5mmY6lD", i68: "https://pay.kiwify.com.br/o2nYbVD", i912: "https://pay.kiwify.com.br/rfivVil", kit: "https://pay.kiwify.com.br/kxAIQ9B" };
   for (const a of document.querySelectorAll('[data-link]')) {
     const url = LINKS[a.dataset.link];
     if (url) a.href = url;
   }
+  try {
+    const q = new URLSearchParams(location.search);
+    const nome = (q.get('nome') || '').trim().slice(0, 30);
+    const idade = parseInt(q.get('idade') || '', 10);
+    const faixa = idade >= 3 && idade <= 5 ? 'i35' : idade >= 6 && idade <= 8 ? 'i68' : idade >= 9 && idade <= 12 ? 'i912' : '';
+    if (nome || faixa) {
+      const p = document.getElementById('plano');
+      p.textContent = nome ? 'Plano de férias pro ' + nome + (faixa ? ' (' + idade + ' anos)' : '') : 'Plano de férias para ' + idade + ' anos';
+      p.hidden = false;
+    }
+    const filhos = parseInt(q.get('filhos') || '', 10);
+    const alvo = filhos >= 2 ? 'kit' : faixa;
+    if (alvo) {
+      const el = document.querySelector('[data-link="' + alvo + '"]');
+      el.classList.add('alvo');
+      const cta = document.getElementById('cta');
+      cta.textContent = alvo === 'kit' ? 'Ver o Kit para os seus filhos' : (nome ? 'Ver o plano pro ' + nome : 'Ver o plano de ' + idade + ' anos');
+      cta.addEventListener('click', e => { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+    }
+  } catch (e) {}
   const faixa = document.getElementById('faixa'), marq = document.getElementById('marq');
   const orig = [...faixa.children];
   for (const f of orig) { const c = f.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.tabIndex = -1; faixa.appendChild(c); }
